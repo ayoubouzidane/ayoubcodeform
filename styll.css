@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  min-height: 100vh;
+  background-image: url("bakground pic.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px); /* subtract header height if needed */
+}
+
+
+/* HEADER */
+/* HEADER */
+header {
+  width: 100%;
+  padding: 10px 40px;
+  background-color: #ffffff00;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgb(0, 0, 0);
+  position: relative; /* or fixed if you want it always on top */
+  z-index: 10; /* ensure it stays above page content */
+}
+
+
+/* NAVIGATION */
+.navigation {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  background-color: transparent;
+  padding: 10px 15px;
+  border-radius: 20px; /* rounded corners for nav container */
+  box-shadow: 0 4px 5px rgba(0, 0, 0, 0.963);
+  
+}
+
+.navigation ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin-top: 30px;
+}
+
+.navigation a {
+  color: #ffa537;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0s;
+
+}
+
+.navigation a:hover {
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* NEW FORM - moved slightly higher */
+/* NEW FORM - positioned lower for better screen fit */
+.new-form {
+  position: absolute;
+  top: 80%; /* moved down from 40% to 55% */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.283);
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgb(0, 0, 0);
+  text-align: center;
+}
+
+
+.new-form h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.new-form input,
+.new-form select,
+.new-form button {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.new-form button {
+  background-color: #ffa537;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.new-form button:hover {
+  background-color: #ff8c00;
+}
+
+/* VALIDATION BOX */
+/* VALIDATION BOX - SMALLER VERSION */
+.valide {
+  position: fixed;
+  top: 179px;
+  right: 80px;
+  width: 180px;              /* smaller width */
+  background-color: orange;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;       /* slightly smaller radius */
+  padding: 8px;              /* reduced padding */
+  box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+  text-align: center;
+  z-index: 1000;
+}
+
+/* TEXT INSIDE */
+.valide h3 {
+  font-size: 17px;           /* smaller text */
+  margin-bottom: 8px;
+}
+
+
+
+/* ATTENTION ICON */
+.pa1 {
+  width: 45px;
+  height: 45px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .new-form {
+    width: 85%;
+    max-width: 400px;
+  }
+
+  .valide {
+    width: 180px;
+    top: 100px;
+    right: 10px;
+  }
+
+  .pa1 {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 20px;
+  }
+
+  .navigation ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .new-form {
+    width: 90%;
+    max-width: 350px;
+    padding: 20px;
+  }
+
+  .valide {
+    width: 75%;
+    top: 80px;
+    right: 10%;
+  }
+
+  .pa1 {
+    width: 40px;
+    height: 40px;
+  }
+}
